@@ -1,0 +1,1 @@
+print('Natural Gas Dashboard Ready')
